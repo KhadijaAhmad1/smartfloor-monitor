@@ -70,7 +70,7 @@ Pure HTML, CSS and vanilla JavaScript. No build step, no framework, no external 
 Clone the repo and open `smartfloor-monitor.html` in any modern browser. That's it.
 
 ```bash
-git clone https://github.com/yourusername/smartfloor-monitor.git
+git clone https://github.com/KhadijaAhmad1/smartfloor-monitor.git
 cd smartfloor-monitor
 open smartfloor-monitor.html
 ```
@@ -85,8 +85,8 @@ This demonstrator represents the first phase of a larger applied research direct
 
 ## About
 
-Built by Khadija Ahmad — AI Innovation Lead, with a background in computer science (BSc, First Class) and AI and data science (MSc, Distinction). This project sits alongside other applied AI and data engineering work exploring how manufacturing SMEs can build production-grade data infrastructure without the IT budgets of large enterprise plants.
+Built by Khadija Ahmad, with a background in computer science (BSc) and AI and data science (MSc, Distinction). This project sits alongside other applied AI and data engineering work exploring how manufacturing SMEs can build production-grade data infrastructure without the IT budgets of large enterprise plants.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
